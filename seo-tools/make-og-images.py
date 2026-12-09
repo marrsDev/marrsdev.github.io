@@ -50,6 +50,9 @@ CARDS = [
     ("og-casement-windows.jpg", "Casement Windows", "Price in Kenya", "Instant quote calculator"),
     ("og-top-hung-windows.jpg", "Top Hung Windows", "Price in Kenya", "Instant quote calculator"),
     ("og-window-blinds.jpg", "Window Blinds", "Price in Kenya", "Instant quote calculator"),
+    ("og-steel-sliding-windows.jpg", "Steel Sliding Windows", "Price in Kenya", "Instant quote calculator"),
+    ("og-steel-sliding-doors.jpg", "Steel Sliding Doors", "Price in Kenya", "Instant quote calculator"),
+    ("og-aluminium-doors.jpg", "Aluminium Doors", "Price in Kenya", "Instant quote calculator"),
     ("og-curtain-walling.jpg", "Curtain Walling", "& Facades", "Instant quote calculator"),
 ]
 

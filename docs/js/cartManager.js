@@ -68,6 +68,23 @@ class CartManager {
 
       // Steel Sliding Windows
       steelType1: { label: '2 Panel Steel Sliding Window', category: 'steelSlidingWindow' },
+      chinaSeriesType61: { label: '1 Panel Sliding Door (No Fixed)', category: 'chinaBathroomSliding' },
+      chinaSeriesType62: { label: 'Single leaf Swing Door (No Fixed)', category: 'chinaSwingDoor' },
+      chinaSeriesType63: { label: 'Single leaf Swing Door with Transom (No Fixed)', category: 'chinaSwingDoor' },
+      chinaSeriesType64: { label: 'Single leaf Swing Door (No Fixed Top, single Fixed Side)', category: 'chinaSwingDoor' },
+      chinaSeriesType65: { label: 'Single leaf Swing Door with Transom (No Fixed Top, single Fixed Side)', category: 'chinaSwingDoor' },
+      chinaSeriesType66: { label: 'Single leaf Swing Door (No Fixed Top, double Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType67: { label: 'Single leaf Swing Door with Transom (No Fixed Top, double Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType68: { label: 'Single leaf Swing Door (No Fixed Top, Multiple Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType69: { label: 'Single leaf Swing Door with Transom (No Fixed Top, Multiple Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType70: { label: 'Single leaf Swing Door (Top Fixed)', category: 'chinaSwingDoor' },
+      chinaSeriesType71: { label: 'Single leaf Swing Door with Transom (Top Fixed)', category: 'chinaSwingDoor' },
+      chinaSeriesType72: { label: 'Single leaf Swing Door (Top Fixed, Fixed Side)', category: 'chinaSwingDoor' },
+      chinaSeriesType73: { label: 'Single leaf Swing Door with Transom (Top Fixed, Fixed Side)', category: 'chinaSwingDoor' },
+      chinaSeriesType74: { label: 'Single leaf Swing Door (Top Fixed, Double Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType75: { label: 'Single leaf Swing Door with Transom (Top Fixed, Double Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType76: { label: 'Single leaf Swing Door (Fixed Top, multiple Fixed Sides)', category: 'chinaSwingDoor' },
+      chinaSeriesType77: { label: 'Single leaf Swing Door with Transom (Fixed Top, multiple Fixed Sides)', category: 'chinaSwingDoor' },
 
       // Steel Sliding Doors
       steelType31: { label: '2 Panel Steel Door (No Fixed)', category: 'steelSlidingDoor' },
@@ -566,9 +583,13 @@ class CartManager {
       ? 'Excluded'
       : `${item.glassThickness} ${item.glassType}`;
 
+    // A china series item has BOTH the overall opening and a door leaf, so the
+    // opening is labelled "Overall" to keep the two widths distinguishable.
+    const sizeNoun = /^chinaSeriesType/.test(String(item.type)) ? 'Overall' : noun;
+
     const rows = [
-      [`${noun} width`, `${item.measurements.width} mm`],
-      [`${noun} height`, `${item.measurements.height} mm`]
+      [`${sizeNoun} width`, `${item.measurements.width} mm`],
+      [`${sizeNoun} height`, `${item.measurements.height} mm`]
     ];
     if (item.ventWidth !== undefined && item.ventWidth !== null) {
       rows.push(['Vent width', `${item.ventWidth} mm`]);
@@ -580,6 +601,14 @@ class CartManager {
     // Doors with a fixed partition and doors with an awning/openable top share ONE
     // input in the calculators, but calling an awning an "fixed partition" on the
     // cart would be misleading. The hybrid categories are the openable-top ones.
+    // China series: the door dimensions that were actually priced.
+    if (item.doorWidth !== undefined && item.doorWidth !== null) {
+      rows.push(['Door width', `${item.doorWidth} mm`]);
+    }
+    if (item.doorHeight !== undefined && item.doorHeight !== null) {
+      rows.push(['Door height', `${item.doorHeight} mm`]);
+    }
+
     if (item.fixedHeight !== undefined && item.fixedHeight !== null) {
       const label = /hybrid/i.test(typeInfo.category)
         ? 'Awning top'
@@ -789,6 +818,8 @@ class CartManager {
       'sliding-hybridAluDoor': 'Sliding Doors with Openable Top',
       'facades': 'Curtain Walling Facades',
       'partitions': 'Office Partitions',
+      'chinaBathroomSliding': 'Bathroom Sliding Doors',
+      'chinaSwingDoor': 'Bathroom Swing Doors',
       'other': 'Other Items'
     };
     return categoryLabels[category] || category;
@@ -807,17 +838,24 @@ class CartManager {
       'sliding-hybridAluDoor': '/img/labels/doors/',
       'facades': '/img/labels/facades/',
       'partitions': '/img/labels/partitions/',
-      'steelSlidingWindow': '/img/type-select-images/',
-      'steelSlidingDoor': '/img/type-select-images/'
+      'chinaBathroomSliding': '/img/type-select-images/bathroomDoorTypes/',
+      'chinaSwingDoor': '/img/type-select-images/bathroomDoorTypes/',
+      'steelSlidingWindow': '/img/type-select-images/steelSlidingWindowTypes/',
+      'steelSlidingDoor': '/img/type-select-images/steelSlidingDoorTypes/'
     };
     
     const dir = imageDirs[category] || '/img/labels/';
 
     // Steel tiles are named steelType-1.png (hyphen) while the stored type key is
     // steelType1, so normalise the filename stem for the steel categories.
+    const isChina = category === 'chinaBathroomSliding' || category === 'chinaSwingDoor';
+
     const stem = (category === 'steelSlidingWindow' || category === 'steelSlidingDoor')
       ? String(type).replace(/^steelType/, 'steelType-')
-      : type;
+      // China tiles are chinaSeriesType-61.png (hyphen) vs chinaSeriesType61.
+      : isChina
+        ? String(type).replace(/^chinaSeriesType/, 'chinaSeriesType-')
+        : type;
 
     return `${dir}${stem}.png`;
   }

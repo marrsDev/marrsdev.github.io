@@ -5,49 +5,49 @@ const casementTypes = [
     {
         id: 'type70',
         value: 'c-type1',
-        imageSrc: 'img/type-select-images/c-type1.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type1.png',
         width: '150px',
         label: 'c-type1'
     },
     {
         id: 'type71',
         value: 'c-type2',
-        imageSrc: 'img/type-select-images/c-type2.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type2.png',
         width: '197px',
         label: 'c-type2'
     },
     {
         id: 'type72',
         value: 'c-type3',
-        imageSrc: 'img/type-select-images/c-type3.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type3.png',
         width: '150px',
         label: 'c-type3'
     },
     {
         id: 'type73',
         value: 'c-type4',
-        imageSrc: 'img/type-select-images/c-type4.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type4.png',
         width: '197px',
         label: 'c-type4'
     },
     {
         id: 'type74',
         value: 'c-type5',
-        imageSrc: 'img/type-select-images/c-type5.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type5.png',
         width: '197px',
         label: 'c-type5'
     },
     {
         id: 'type75',
         value: 'c-type6',
-        imageSrc: 'img/type-select-images/c-type6.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type6.png',
         width: '167px',
         label: 'c-type6'
     },
     {
         id: 'type76',
         value: 'c-type7',
-        imageSrc: 'img/type-select-images/c-type7.png',
+        imageSrc: 'img/type-select-images/casementTypes/c-type7.png',
         width: '167px',
         label: 'c-type7'
     }
@@ -60,35 +60,35 @@ const topHungTypes = [
     {
         id: 'type13',
         value: 'singlePanel',
-        imageSrc: 'img/type-select-images/type-13.png',
+        imageSrc: 'img/type-select-images/topHungTypes/type-13.png',
         width: '150px',
         label: 'Single Panel'
     },
     {
         id: 'type14',
         value: 'doublePanel',
-        imageSrc: 'img/type-select-images/type-14.png',
+        imageSrc: 'img/type-select-images/topHungTypes/type-14.png',
         width: '197px',
         label: 'Double Panels'
     },
     {
         id: 'type15',
         value: 'customLight',
-        imageSrc: 'img/type-select-images/type-15.png',
+        imageSrc: 'img/type-select-images/topHungTypes/type-15.png',
         width: '150px',
         label: 'Custom Light'
     },
     {
         id: 'type16',
         value: 'centerHung',
-        imageSrc: 'img/type-select-images/type-16.png',
+        imageSrc: 'img/type-select-images/topHungTypes/type-16.png',
         width: '150px',
         label: 'Centre-Hung'
     },
     {
         id: 'type17',
         value: 'fixedLight',
-        imageSrc: 'img/type-select-images/type-17.png',
+        imageSrc: 'img/type-select-images/topHungTypes/type-17.png',
         width: '197px',
         label: 'Fixed Light (Small Vent)'
     },
@@ -109,7 +109,7 @@ const slidingTypes = [
     {
         id: 'type1',
         value: '2-noPartition',
-        imageSrc: 'img/type-select-images/type-1.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-1.png',
         width: '150px',
         label: '2 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -118,7 +118,7 @@ const slidingTypes = [
     {
         id: 'type2',
         value: '2-fixedTop',
-        imageSrc: 'img/type-select-images/type-2.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-2.png',
         width: '197px',
         label: '2 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -127,7 +127,7 @@ const slidingTypes = [
     {
         id: 'type3',
         value: '2-doubleFixed',
-        imageSrc: 'img/type-select-images/type-3.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-3.png',
         width: '150px',
         label: '2 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -137,7 +137,7 @@ const slidingTypes = [
     {
         id: 'type4',
         value: '3-noPartition',
-        imageSrc: 'img/type-select-images/type-4.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-4.png',
         width: '197px',
         label: '3 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -146,7 +146,7 @@ const slidingTypes = [
     {
         id: 'type5',
         value: '3-fixedTop',
-        imageSrc: 'img/type-select-images/type-5.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-5.png',
         width: '197px',
         label: '3 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -155,7 +155,7 @@ const slidingTypes = [
     {
         id: 'type6',
         value: '3-doubleFixed',
-        imageSrc: 'img/type-select-images/type-6.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-6.png',
         width: '167px',
         label: '3 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -165,7 +165,7 @@ const slidingTypes = [
     {
         id: 'type7',
         value: '4-noPartition',
-        imageSrc: 'img/type-select-images/type-7.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-7.png',
         width: '167px',
         label: '4 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -174,7 +174,7 @@ const slidingTypes = [
     {
         id: 'type8',
         value: '4-fixedTop',
-        imageSrc: 'img/type-select-images/type-8.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-8.png',
         width: '167px',
         label: '4 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -183,7 +183,7 @@ const slidingTypes = [
     {
         id: 'type9',
         value: '4-doubleFixed',
-        imageSrc: 'img/type-select-images/type-9.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-9.png',
         width: '167px',
         label: '4 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -193,7 +193,7 @@ const slidingTypes = [
     {
         id: 'type10',
         value: '2-openAbleTopFxBtm',
-        imageSrc: 'img/type-select-images/type-10.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-10.png',
         width: '167px',
         label: '2 Panels (Hybrid)',
         hasFixedHeight: true,
@@ -202,7 +202,7 @@ const slidingTypes = [
     {
         id: 'type11',
         value: '3-openAbleTopFxBtm',
-        imageSrc: 'img/type-select-images/type-11.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-11.png',
         width: '167px',
         label: '3 Panels (Hybrid)',
         hasFixedHeight: true,
@@ -211,7 +211,7 @@ const slidingTypes = [
     {
         id: 'type12',
         value: '4-openAbleTopFxBtm',
-        imageSrc: 'img/type-select-images/type-12.png',
+        imageSrc: 'img/type-select-images/slidingTypes/type-12.png',
         width: '167px',
         label: '4 Panels (Hybrid)',
         hasFixedHeight: true,
@@ -227,7 +227,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type31',
         value: '2-noPartition-aluDoor',
-        imageSrc: 'img/type-select-images/type-31.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-31.png',
         width: '150px',
         label: '2 Panels Door (No Fixed) - no insect Mesh',
         hasFixedHeight: false,
@@ -236,7 +236,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type32',
         value: '2-fixedTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-32.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-32.png',
         width: '197px',
         label: '2 Panels Door (Single Fixed) - no insect Mesh',
         hasFixedHeight: true,
@@ -247,7 +247,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type34',
         value: '3-noPartition-aluDoor',
-        imageSrc: 'img/type-select-images/type-34.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-34.png',
         width: '197px',
         label: '3 Panels Door (No Fixed) - no insect Mesh',
         hasFixedHeight: false,
@@ -256,7 +256,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type35',
         value: '3-fixedTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-35.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-35.png',
         width: '197px',
         label: '3 Panels Door (Single Fixed) - no insect Mesh',
         hasFixedHeight: true,
@@ -267,7 +267,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type37',
         value: '4-noPartition-aluDoor',
-        imageSrc: 'img/type-select-images/type-37.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-37.png',
         width: '167px',
         label: '4 Panels Door (No Fixed) - no insect Mesh',
         hasFixedHeight: false,
@@ -276,7 +276,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type38',
         value: '4-fixedTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-38.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-38.png',
         width: '167px',
         label: '4 Panels Door (Single Fixed) - no insect Mesh',
         hasFixedHeight: true,
@@ -287,7 +287,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type41',
         value: '2-openAbleTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-41.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-41.png',
         width: '167px',
         label: '2 Panels Door (Hybrid) - no insect Mesh',
         hasFixedHeight: true,
@@ -296,7 +296,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type42',
         value: '3-openAbleTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-42.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-42.png',
         width: '167px',
         label: '3 Panels Door (Hybrid) - no insect Mesh',
         hasFixedHeight: true,
@@ -305,7 +305,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type43',
         value: '4-openAbleTop-aluDoor',
-        imageSrc: 'img/type-select-images/type-43.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-43.png',
         width: '167px',
         label: '4 Panels Door (Hybrid) - no insect Mesh',
         hasFixedHeight: true,
@@ -314,7 +314,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type44',
         value: '2-noPartition-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-44.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-44.png',
         width: '167px',
         label: '2 Panels Door (with insect mesh)',
         hasFixedHeight: false,
@@ -323,7 +323,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type45',
         value: '2-fixedTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-45.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-45.png',
         width: '167px',
         label: '2 Panels Door (with insect mesh)',
         hasFixedHeight: true,
@@ -332,7 +332,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type46',
         value: '3-noPartition-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-46.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-46.png',
         width: '167px',
         label: '3 Panels Door (with insect mesh)',
         hasFixedHeight: false,
@@ -341,7 +341,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type47',
         value: '3-fixedTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-47.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-47.png',
         width: '167px',
         label: '3 Panels Door (with insect mesh)',
         hasFixedHeight: true,
@@ -350,7 +350,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type48',
         value: '4-noPartition-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-48.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-48.png',
         width: '167px',
         label: '4 Panels Door (with insect mesh)',
         hasFixedHeight: false,
@@ -359,7 +359,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type49',
         value: '4-fixedTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-49.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-49.png',
         width: '167px',
         label: '4 Panels Door (with insect mesh)',
         hasFixedHeight: true,
@@ -368,7 +368,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type50',
         value: '2-openAbleTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-50.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-50.png',
         width: '167px',
         label: '2 Panels Door (Hybrid with insect mesh)',
         hasFixedHeight: true,
@@ -377,7 +377,7 @@ const slidingAluDoorTypes = [
     {
         id: 'type51',
         value: '3-openAbleTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-51.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-51.png',
         width: '167px',
         label: '3 Panels Door (Hybrid with insect mesh)',
         hasFixedHeight: true,
@@ -386,7 +386,7 @@ const slidingAluDoorTypes = [
         {
         id: 'type52',
         value: '4-openAbleTop-aluDoor-withMosquitoPanel',
-        imageSrc: 'img/type-select-images/type-52.png',
+        imageSrc: 'img/type-select-images/slidingAluDoorTypes/type-52.png',
         width: '167px',
         label: '4 Panels Door (Hybrid with insect mesh)',
         hasFixedHeight: true,
@@ -403,7 +403,7 @@ const windowBlindsTypes = [
     {
         id: 'bType1',
         value: 'vertical-one-way-blind',
-        imageSrc: 'img/type-select-images/bType-1.png',
+        imageSrc: 'img/type-select-images/windowBlindsTypes/bType-1.png',
         width: '150px',
         label: 'Vertical one-way blinds',
         typeKey: 'bType1'
@@ -413,7 +413,7 @@ const windowBlindsTypes = [
     {
         id: 'bType2',
         value: 'vertical-two-way-blind',
-        imageSrc: 'img/type-select-images/bType-2.png',
+        imageSrc: 'img/type-select-images/windowBlindsTypes/bType-2.png',
         width: '150px',
         label: 'Vertical two-way blinds (center-split)',
         typeKey: 'bType2'
@@ -423,7 +423,7 @@ const windowBlindsTypes = [
     {
         id: 'bType3',
         value: 'Zebra-roller-blind',
-        imageSrc: 'img/type-select-images/bType-3.png',
+        imageSrc: 'img/type-select-images/windowBlindsTypes/bType-3.png',
         width: '150px',
         label: 'Zebra roller blinds',
         typeKey: 'bType3'
@@ -433,11 +433,225 @@ const windowBlindsTypes = [
     {
         id: 'bType4',
         value: 'Plain-roller-blind',
-        imageSrc: 'img/type-select-images/bType-4.png',
+        imageSrc: 'img/type-select-images/windowBlindsTypes/bType-4.png',
         width: '150px',
         label: 'Plain roller blinds',
         typeKey: 'bType4'
     },
+];
+
+// ============================================
+// OTHER DOOR TYPES (NEW)
+// ============================================
+const bathroomDoorTypes = [
+    // Single Panel Sliding Door
+    {
+        id: 'chinaSeriesType61',
+        value: '1-panel-no-fixed-top-no-fixed-sides-bathroom-sliding',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-61.png',
+        width: '150px',
+        label: '1 Panel Sliding Door (No Fixed)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType61'
+    },
+
+    {
+        id: 'chinaSeriesType62',
+        value: 'single-leaf-no-fixed-top-no-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-62.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (No Fixed)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType62'
+    },
+
+    {
+        id: 'chinaSeriesType63',
+        value: 'single-leaf-no-fixed-top-no-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-63.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (No Fixed)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType63'
+    },
+    {
+        id: 'chinaSeriesType64',
+        value: 'single-leaf-no-fixed-top-single-fixed-side-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-64.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (No Fixed Top, single Fixed Side)',
+        hasFixedHeight: false,
+        hasFixedSide: true,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType64'
+    },
+    {
+        id: 'chinaSeriesType65',
+        value: 'single-leaf-no-fixed-top-single-fixed-side-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-65.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (No Fixed Top, single Fixed Side)',
+        hasFixedHeight: false,
+        hasFixedSide: true,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType65'
+    },
+    {
+        id: 'chinaSeriesType66',
+        value: 'single-leaf-no-fixed-top-double-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-66.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (No Fixed Top, double Fixed Sides)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: true,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType66'
+    },
+    {
+        id: 'chinaSeriesType67',
+        value: 'single-leaf-no-fixed-top-double-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-67.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (No Fixed Top, double Fixed Sides)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: true,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType67'
+    },
+    {
+        id: 'chinaSeriesType68',
+        value: 'single-leaf-no-fixed-top-multiple-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-68.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (No Fixed Top, Multiple Fixed Sides)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: true,
+        typeKey: 'chinaSeriesType68'
+    },
+    {
+        id: 'chinaSeriesType69',
+        value: 'single-leaf-no-fixed-top-multiple-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-69.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (No Fixed Top, Multiple Fixed Sides)',
+        hasFixedHeight: false,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: true,
+        typeKey: 'chinaSeriesType69'
+    },
+    {
+        id: 'chinaSeriesType70',
+        value: 'single-leaf-fixed-top-no-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-70.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (Top Fixed)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType70'
+    },
+    {
+        id: 'chinaSeriesType71',
+        value: 'single-leaf-fixed-top-no-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-71.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (Top Fixed)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType71'
+    },
+    {
+        id: 'chinaSeriesType72',
+        value: 'single-leaf-fixed-top-single-fixed-side-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-72.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (Top Fixed, Fixed Side)',
+        hasFixedHeight: true,
+        hasFixedSide: true,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType72'
+    },
+    {
+        id: 'chinaSeriesType73',
+        value: 'single-leaf-fixed-top-single-fixed-side-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-73.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (Top Fixed, Fixed Side)',
+        hasFixedHeight: true,
+        hasFixedSide: true,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType73'
+    },
+    {
+        id: 'chinaSeriesType74',
+        value: 'single-leaf-fixed-top-double-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-74.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (Top Fixed, Double Fixed Sides)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: true,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType74'
+    },
+    {
+        id: 'chinaSeriesType75',
+        value: 'single-leaf-fixed-top-double-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-75.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (Top Fixed, Double Fixed Sides)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: true,
+        hasMultipleFixedSides: false,
+        typeKey: 'chinaSeriesType75'
+    },
+    {
+        id: 'chinaSeriesType76',
+        value: 'single-leaf-fixed-top-multiple-fixed-sides-swingDoor',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-76.png',
+        width: '197px',
+        label: 'Single leaf Swing Door (Fixed Top, multiple Fixed Sides)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: true,
+        typeKey: 'chinaSeriesType76'
+    },
+    {
+        id: 'chinaSeriesType77',
+        value: 'single-leaf-fixed-top-multiple-fixed-sides-swingDoor-with-transom',
+        imageSrc: 'img/type-select-images/bathroomDoorTypes/chinaSeriesType-77.png',
+        width: '197px',
+        label: 'Single leaf Swing Door with Transom (Fixed Top, multiple Fixed Sides)',
+        hasFixedHeight: true,
+        hasFixedSide: false,
+        hasDoubleFixedSides: false,
+        hasMultipleFixedSides: true,
+        typeKey: 'chinaSeriesType77'
+    },
+
 ];
 
 // ============================================
@@ -448,7 +662,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType1',
         value: '2-noPartition',
-        imageSrc: 'img/type-select-images/steelType-1.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-1.png',
         width: '150px',
         label: '2 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -457,7 +671,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType2',
         value: '2-fixedTop',
-        imageSrc: 'img/type-select-images/steelType-2.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-2.png',
         width: '197px',
         label: '2 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -466,7 +680,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType3',
         value: '2-doubleFixed',
-        imageSrc: 'img/type-select-images/steelType-3.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-3.png',
         width: '150px',
         label: '2 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -476,7 +690,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType4',
         value: '3-noPartition',
-        imageSrc: 'img/type-select-images/steelType-4.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-4.png',
         width: '197px',
         label: '3 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -485,7 +699,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType5',
         value: '3-fixedTop',
-        imageSrc: 'img/type-select-images/steelType-5.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-5.png',
         width: '197px',
         label: '3 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -494,7 +708,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType6',
         value: '3-doubleFixed',
-        imageSrc: 'img/type-select-images/steelType-6.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-6.png',
         width: '167px',
         label: '3 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -504,7 +718,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType7',
         value: '4-noPartition',
-        imageSrc: 'img/type-select-images/steelType-7.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-7.png',
         width: '167px',
         label: '4 Panels (No Fixed)',
         hasFixedHeight: false,
@@ -513,7 +727,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType8',
         value: '4-fixedTop',
-        imageSrc: 'img/type-select-images/steelType-8.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-8.png',
         width: '167px',
         label: '4 Panels (Single Fixed)',
         hasFixedHeight: true,
@@ -522,7 +736,7 @@ const steelSlidingWindowTypes = [
     {
         id: 'steelType9',
         value: '4-doubleFixed',
-        imageSrc: 'img/type-select-images/steelType-9.png',
+        imageSrc: 'img/type-select-images/steelSlidingWindowTypes/steelType-9.png',
         width: '167px',
         label: '4 Panels (Double Fixed)',
         hasFixedHeight: true,
@@ -539,7 +753,7 @@ const steelSlidingDoorTypes = [
     {
         id: 'steelType31',
         value: '2-noPartition-steelSlidingDoor',
-        imageSrc: 'img/type-select-images/steelType-31.png',
+        imageSrc: 'img/type-select-images/steelSlidingDoorTypes/steelType-31.png',
         width: '150px',
         label: '2 Panels Steel Door (No Fixed) - no insect Mesh',
         hasFixedHeight: false,
@@ -548,7 +762,7 @@ const steelSlidingDoorTypes = [
     {
         id: 'steelType32',
         value: '2-fixedTop-steelSlidingDoor',
-        imageSrc: 'img/type-select-images/steelType-32.png',
+        imageSrc: 'img/type-select-images/steelSlidingDoorTypes/steelType-32.png',
         width: '197px',
         label: '2 Panels Steel Door (Single Fixed) - no insect Mesh',
         hasFixedHeight: true,
@@ -560,7 +774,7 @@ const steelSlidingDoorTypes = [
     {
         id: 'steelType37',
         value: '4-noPartition-steelSlidingDoor',
-        imageSrc: 'img/type-select-images/steelType-37.png',
+        imageSrc: 'img/type-select-images/steelSlidingDoorTypes/steelType-37.png',
         width: '167px',
         label: '4 Panels Steel Door (No Fixed) - no insect Mesh',
         hasFixedHeight: false,
@@ -569,7 +783,7 @@ const steelSlidingDoorTypes = [
     {
         id: 'steelType38',
         value: '4-fixedTop-steelSlidingDoor',
-        imageSrc: 'img/type-select-images/steelType-38.png',
+        imageSrc: 'img/type-select-images/steelSlidingDoorTypes/steelType-38.png',
         width: '167px',
         label: '4 Panels Door (Single Fixed) - no insect Mesh',
         hasFixedHeight: true,
@@ -1462,6 +1676,7 @@ function selectSteelSlidingWindowType(type, element) {
 
     // Globals so app.js can read the selection across script boundaries
     window.selectedSteelSlidingWindowTypeKey = type.typeKey;
+    updateFamilyPreview(type.typeKey);
     window.currentSteelSlidingWindowTypeKey = type.typeKey;
 
     console.log(`Selected steel sliding window: ${type.value} - ${type.label} (key: ${type.typeKey})`);
@@ -1566,6 +1781,7 @@ function selectSteelSlidingDoorType(type, element) {
 
     // CRITICAL FIX: Update the global window property so app.js can read it
     window.selectedSteelSlidingDoorTypeKey = type.typeKey;
+    updateFamilyPreview(type.typeKey);
     window.currentSteelSlidingDoorTypeKey = type.typeKey;
     
     console.log(`Selected sliding type: ${type.value} - ${type.label} (key: ${type.typeKey})`);
@@ -1740,6 +1956,186 @@ function initSteelSlidingDoorSelection() {
 }
 
 // ============================================
+// PREVIEW IMAGES (china series + steel)
+// ============================================
+// These families push their own preview art into #img-type. app.js only drives
+// the sliding / top-hung / door / casement previews, so the paths are resolved
+// here using the same folder layout (img/previewLabels/<family>/).
+function previewPathFor(typeKey) {
+    const name = String(typeKey || '');
+
+    if (/^chinaSeriesType\d+$/.test(name)) {
+        return `img/previewLabels/bathroomDoorTypes/${name}.png`;
+    }
+
+    if (/^steelType\d+$/.test(name)) {
+        const n = Number(name.match(/^steelType(\d+)/)[1]);
+        const folder = [31, 32, 37, 38].includes(n)
+            ? 'steelSlidingDoorTypes'
+            : 'steelSlidingWindowTypes';
+        // Steel can exclude glazing, and the art has a matching variant.
+        const excluded = !!(document.getElementById('glazing-toggle')?.checked);
+        return `img/previewLabels/${folder}/${name}${excluded ? '-no-glazing' : ''}.png`;
+    }
+
+    return null;
+}
+
+function updateFamilyPreview(typeKey) {
+    const img = document.getElementById('img-type');
+    const path = previewPathFor(typeKey);
+    if (img && path) img.src = path;
+}
+
+// ============================================
+// CHINA SERIES CONFLICT OVERRIDES (one day)
+// ============================================
+// When a chinaSeriesType64/65 calculation is refused, the user may re-select that
+// same type to keep the design anyway. The choice is remembered for the rest of
+// the day so later attempts are allowed silently (with an info note).
+function chinaOverrideStore() {
+    try {
+        return JSON.parse(localStorage.getItem('chinaConflictOverrides') || '{}');
+    } catch (e) {
+        return {};
+    }
+}
+
+function todayStamp() {
+    return new Date().toISOString().slice(0, 10);
+}
+
+function isChinaConflictAllowed(typeKey) {
+    const store = chinaOverrideStore();
+    return store.date === todayStamp()
+        && Array.isArray(store.types)
+        && store.types.indexOf(typeKey) !== -1;
+}
+
+function recordChinaConflictOverride(typeKey) {
+    const store = chinaOverrideStore();
+    const types = (store.date === todayStamp() && Array.isArray(store.types)) ? store.types : [];
+    if (types.indexOf(typeKey) === -1) types.push(typeKey);
+    try {
+        localStorage.setItem('chinaConflictOverrides', JSON.stringify({ date: todayStamp(), types }));
+    } catch (e) {
+        // storage unavailable - the override simply will not persist
+    }
+}
+
+// ============================================
+// CHINA SERIES (BATHROOM DOORS) SELECTION
+// ============================================
+let selectedChinaSeriesType = null;
+let selectedChinaSeriesTypeKey = null;
+
+function selectChinaSeriesType(type, element) {
+    document.querySelectorAll('#chinaSeriesTypeSelector .image-option').forEach(option => {
+        option.classList.remove('selected');
+    });
+
+    if (element) element.classList.add('selected');
+
+    selectedChinaSeriesType = type;
+    selectedChinaSeriesTypeKey = type.typeKey;
+    window.selectedChinaSeriesTypeKey = type.typeKey;
+    window.currentChinaSeriesTypeKey = type.typeKey;
+
+    // Door width only means anything for a type with a fixed side; door height
+    // only for a type with a fixed top. The rest hide those inputs.
+    const takesDoorWidth = !!(type.hasFixedSide || type.hasDoubleFixedSides || type.hasMultipleFixedSides);
+    const takesDoorHeight = !!type.hasFixedHeight;
+
+    const widthContainer = document.getElementById('doorWidthContainer');
+    if (widthContainer) {
+        if (takesDoorWidth) widthContainer.classList.add('visible');
+        else widthContainer.classList.remove('visible');
+    }
+
+    const heightContainer = document.getElementById('doorHeightContainer');
+    if (heightContainer) {
+        if (takesDoorHeight) heightContainer.classList.add('visible');
+        else heightContainer.classList.remove('visible');
+    }
+
+    updateFamilyPreview(type.typeKey);
+
+    // Re-selecting the type that was just refused is the user's opt-in.
+    if (window.lastDeniedChinaType && type.typeKey === window.lastDeniedChinaType) {
+        recordChinaConflictOverride(type.typeKey);
+        window.lastDeniedChinaType = null;
+    }
+
+    // Describe the shape of the type in the preview area: which way it is fixed
+    // and how many fixed sides it has. Previously this span stayed blank.
+    const topLabel = type.hasFixedHeight ? 'Fixed top' : 'No fixed top';
+    const sideLabel = type.hasMultipleFixedSides
+        ? 'Multiple fixed sides'
+        : type.hasDoubleFixedSides
+            ? 'Double fixed sides'
+            : type.hasFixedSide
+                ? 'One fixed side'
+                : 'No fixed sides';
+
+    const typeCode = document.getElementById('type-code');
+    if (typeCode) {
+        typeCode.textContent = `- ${type.typeKey.replace('chinaSeriesType', 'type')} · ${topLabel} · ${sideLabel}`;
+    }
+
+    console.log(`Selected china series type: ${type.value} - ${type.label} (key: ${type.typeKey})`);
+}
+
+function selectChinaSeriesTypeByKey(typeKey) {
+    const container = document.getElementById('chinaSeriesTypeSelector');
+    if (!container) return false;
+
+    const type = bathroomDoorTypes.find(t => t.typeKey === typeKey);
+    if (!type) return false;
+
+    const option = container.querySelector(`.image-option[data-type-key="${typeKey}"]`);
+    if (!option) return false;
+
+    selectChinaSeriesType(type, option);
+    if (option.scrollIntoView) option.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    return true;
+}
+
+function getSelectedChinaSeriesType() {
+    return selectedChinaSeriesType;
+}
+
+function initChinaSeriesTypeSelection() {
+    const container = document.getElementById('chinaSeriesTypeSelector');
+    if (!container) return;
+
+    container.innerHTML = '';
+
+    bathroomDoorTypes.forEach(type => {
+        const optionDiv = document.createElement('div');
+        optionDiv.className = 'image-option';
+        optionDiv.dataset.type = type.value;
+        optionDiv.dataset.id = type.id;
+        optionDiv.dataset.typeKey = type.typeKey;
+
+        optionDiv.innerHTML = `
+            <img src="${type.imageSrc}" alt="${type.label}" width="${type.width}" height="110">
+        `;
+
+        optionDiv.addEventListener('click', (e) => {
+            e.stopPropagation();
+            selectChinaSeriesType(type, optionDiv);
+        });
+
+        container.appendChild(optionDiv);
+    });
+
+    if (bathroomDoorTypes.length > 0) {
+        const firstOption = container.querySelector('.image-option');
+        if (firstOption) selectChinaSeriesType(bathroomDoorTypes[0], firstOption);
+    }
+}
+
+// ============================================
 // WINDOW BLINDS SELECTION
 // ============================================
 let selectedWindowBlindType = null;
@@ -1877,6 +2273,18 @@ function initAllSelections() {
     // Initialize based on which selector exists on the page
     if (document.getElementById('windowBlindTypeSelector')) {
         initWindowBlindSelection();
+    }
+
+    if (document.getElementById('chinaSeriesTypeSelector')) {
+        initChinaSeriesTypeSelection();
+    }
+
+    // Switching glazing off swaps the steel preview for its -no-glazing art.
+    const glazingToggle = document.getElementById('glazing-toggle');
+    if (glazingToggle) {
+        glazingToggle.addEventListener('change', function () {
+            updateFamilyPreview(window.selectedSteelSlidingWindowTypeKey || window.selectedSteelSlidingDoorTypeKey);
+        });
     }
 
     if (document.getElementById('steelSlidingWindowTypeSelector')) {
@@ -2052,6 +2460,11 @@ window.getSelectedSlidingAluDoorType = () => selectedSlidingAluDoorType;
 window.getSelectedSlidingAluDoorTypeKey  = () => selectedSlidingAluDoorTypeKey ;
 window.getAluDoorNoFixedFallback = getAluDoorNoFixedFallback;
 window.selectAluDoorTypeByKey = selectAluDoorTypeByKey;
+window.selectChinaSeriesTypeByKey = selectChinaSeriesTypeByKey;
+window.updateFamilyPreview = updateFamilyPreview;
+window.isChinaConflictAllowed = isChinaConflictAllowed;
+window.recordChinaConflictOverride = recordChinaConflictOverride;
+window.getSelectedChinaSeriesType = getSelectedChinaSeriesType;
 window.scrollAluDoorTypeIntoView = scrollAluDoorTypeIntoView;
 window.getCurrentFixedHeight = () => currentFixedHeight;
 window.getCurrentSlidingAluDoorFixedHeight = () => currentSlidingAluDoorFixedHeight;

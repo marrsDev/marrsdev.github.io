@@ -291,6 +291,134 @@ if (fixedHeight !== null && !isNaN(fixedHeight)) {
     // ============================================
     // STEEL SLIDING WINDOW CALCULATION (UPDATED)
     // ============================================
+    const CHINA_CONFLICT_MESSAGE = 'This design & measurements have been flagged as conflicting with practical designs but allowed anyways.';
+
+    // Small (i) beside the cost, shown only when a flagged design was allowed.
+    function showChinaConflictNote() {
+        const cost = document.getElementById('cost');
+        if (!cost) return;
+
+        let note = document.getElementById('china-conflict-note');
+        if (!note) {
+            note = document.createElement('span');
+            note.id = 'china-conflict-note';
+            note.textContent = ' \u24d8';
+            note.title = CHINA_CONFLICT_MESSAGE;
+            note.style.cssText = 'cursor:pointer;color:#c0392b;margin-left:6px;font-weight:bold;';
+            note.addEventListener('click', function () { alert(CHINA_CONFLICT_MESSAGE); });
+            cost.parentNode.insertBefore(note, cost.nextSibling);
+        }
+        note.style.display = 'inline';
+    }
+
+    function hideChinaConflictNote() {
+        const note = document.getElementById('china-conflict-note');
+        if (note) note.style.display = 'none';
+    }
+
+    async function calculateBathroomDoorsCost() {
+        const height = parseInt(document.getElementById('heightId')?.value || 0);
+        const width = parseInt(document.getElementById('widthId')?.value || 0);
+        const glassType = document.getElementById('glassType')?.value || 'clear';
+        const glassThickness = document.getElementById('glassThickness')?.value || '4mm';
+        // Order spec (does not affect the price), but the cart record requires it.
+        const profileColour = document.getElementById('profileColour')?.value || 'white';
+
+        let selectedTypeKey = window.selectedChinaSeriesTypeKey || null;
+        if (!selectedTypeKey) selectedTypeKey = 'chinaSeriesType61';
+
+        const conflictEligible = selectedTypeKey === 'chinaSeriesType64' || selectedTypeKey === 'chinaSeriesType65';
+        const allowConflict = conflictEligible
+            && typeof window.isChinaConflictAllowed === 'function'
+            && window.isChinaConflictAllowed(selectedTypeKey);
+
+        const doorWidthInput = document.getElementById('doorWidthInput');
+        const doorHeightInput = document.getElementById('doorHeightInput');
+
+        const doorWidth = doorWidthInput && doorWidthInput.value.trim() !== ''
+            ? parseInt(doorWidthInput.value)
+            : null;
+        const doorHeight = doorHeightInput && doorHeightInput.value.trim() !== ''
+            ? parseInt(doorHeightInput.value)
+            : null;
+
+        if (!height || !width || height <= 0 || width <= 0) {
+            alert('Please enter valid height and width values');
+            return null;
+        }
+
+        const requestData = {
+            height,
+            width,
+            chinaSeriesTypeKey: selectedTypeKey,
+            doorWidth,
+            doorHeight,
+            glassType,
+            glassThickness,
+            profileColour,
+            allowConflict
+        };
+
+        console.log('🛁 China series request:', requestData);
+
+        const response = await fetch(`${HEROKU_BACKEND_URL}/api/china-calculations`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(requestData)
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (!response.ok) {
+            // A refusal, not a failure. When the backend says a better type fits,
+            // select its tile so the user only has to press calculate again.
+            if (data.fallbackType) {
+                const applied = typeof window.selectChinaSeriesTypeByKey === 'function'
+                    ? window.selectChinaSeriesTypeByKey(data.fallbackType)
+                    : false;
+
+                console.log(`↪️ Fallback to ${data.fallbackType}: ${applied ? 'selected' : 'NOT selected'}`);
+
+                // Remember which type was refused so that re-selecting it opts in.
+                window.lastDeniedChinaType = selectedTypeKey;
+
+                const hint = conflictEligible
+                    ? ' .. reselect again if you really want the earlier design.'
+                    : '';
+                alert((data.message || 'That type cannot be used for these dimensions.') + hint);
+                return null;
+            }
+
+            alert(data.message || data.error || `Calculation failed (${response.status})`);
+            return null;
+        }
+
+        // Non-fatal adjustment, e.g. a door width trimmed to the 1200mm maximum.
+        if (data.notice) alert(data.notice);
+
+        if (data.conflictAllowed) {
+            showChinaConflictNote();
+        } else {
+            hideChinaConflictNote();
+        }
+
+        if (data.success && data.totalCost !== undefined) {
+            return {
+                cost: data.totalCost,
+                breakdown: data.breakdown,
+                requestData: {
+                    ...requestData,
+                    doorWidth: data.doorWidth,
+                    doorHeight: data.doorHeight
+                }
+            };
+        }
+
+        throw new Error('Invalid response format from server');
+    }
+
     async function calculateSteelSlidingWindowCost() {
         // Get values for sliding windows
         const height = parseInt(document.getElementById('heightId')?.value || 0);
@@ -1002,6 +1130,9 @@ if (doorHasFixedHeight) {
             case 'blinds':
                 result = await calculateWindowBlindsCost();
                 break;
+            case 'bathroomDoors':
+                result = await calculateBathroomDoorsCost();
+                break;
             case 'sliding':
             default:
                 result = await calculateSlidingCost();
@@ -1667,6 +1798,31 @@ if (doorHasFixedHeight) {
     // ============================================
     // UPDATE FUNCTIONS
     // ============================================
+    // Which folder a preview image lives in, by its type number. Mirrors the
+    // layout of img/previewLabels/ (and img/type-select-images/).
+    function getPreviewFolder(imageName) {
+        const name = String(imageName || '');
+
+        // Each family keeps its own filename convention.
+        if (/^c-type\d+$/.test(name))           return 'casementTypes/';
+        if (/^bType\d+$/.test(name))            return 'windowBlindsTypes/';
+        if (/^chinaSeriesType\d+$/.test(name))  return 'bathroomDoorTypes/';
+        if (/^steelType\d+(-no-glazing)?$/.test(name)) {
+            const steelType = Number(name.match(/^steelType(\d+)/)[1]);
+            return (steelType === 31 || steelType === 32 || steelType === 37 || steelType === 38)
+                ? 'steelSlidingDoorTypes/'
+                : 'steelSlidingWindowTypes/';
+        }
+
+        // Plain type-N: 1-12 sliding, 13-19 top-hung, 31-52 aluminium doors.
+        const match = /^type-(\d+)$/.exec(name);
+        if (!match) return 'slidingTypes/';
+        const n = Number(match[1]);
+        if (n <= 12) return 'slidingTypes/';
+        if (n <= 19) return 'topHungTypes/';
+        return 'slidingAluDoorTypes/';
+    }
+
     function updatePreview() {
         console.log('Updating preview');
         
@@ -1709,18 +1865,10 @@ if (doorHasFixedHeight) {
                 const casementType = selectedImage.dataset.type;
                 console.log('Casement type selected:', casementType);
                 
-                const casementMap = {
-                    'c-type1': 'type-70',
-                    'c-type2': 'type-71', 
-                    'c-type3': 'type-72',
-                    'c-type4': 'type-73',
-                    'c-type5': 'type-74',
-                    'c-type6': 'type-75',
-                    'c-type7': 'type-76'
-                };
-                imageName = casementMap[casementType] || 'type-70';
+                // Casement preview art is named c-type1..c-type7 (not type-70+).
+                  imageName = casementType || 'c-type1';
             } else {
-                imageName = 'type-70';
+                imageName = 'c-type1';
             }
         } else if (currentPage === 'sliding') {
             // Handle sliding windows - FIRST try the image selector (new method)
@@ -1814,8 +1962,11 @@ if (doorHasFixedHeight) {
         const typeCodeElement = document.getElementById('type-code');
         
         if (imgElement) {
-            imgElement.src = `img/previewLabels/${imageName}.png`;
-            console.log(`Preview image updated to: img/previewLabels/${imageName}.png`);
+            // Preview art is grouped per product family, so resolve the folder
+            // from the image name rather than from the page being viewed.
+            const previewFolder = getPreviewFolder(imageName);
+            imgElement.src = `img/previewLabels/${previewFolder}${imageName}.png`;
+            console.log(`Preview image updated to: img/previewLabels/${previewFolder}${imageName}.png`);
         }
         if (typeCodeElement) {
             // Show the selected type's descriptor as a dash list. The selector tiles
@@ -1906,7 +2057,8 @@ if (doorHasFixedHeight) {
             'aluminium-casement-windows.html': 'casement',
             'window-blinds.html': 'blinds',
             'steel-sliding-windows.html': 'steelSlidingWindows',
-            'steel-sliding-doors.html': 'steelSlidingDoors'
+            'steel-sliding-doors.html': 'steelSlidingDoors',
+            'aluminium-doors.html': 'bathroomDoors'
         };
         
         if (pageMap[filename]) {

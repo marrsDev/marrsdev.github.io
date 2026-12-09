@@ -138,6 +138,20 @@
         { "name": "Steel Sliding Doors", "path": "/steel-sliding-doors.html" }
       ],
       "sitemap": { "priority": "0.8", "changefreq": "monthly" }
+    },
+    {
+      "file": "aluminium-doors.html",
+      "path": "/aluminium-doors.html",
+      "title": "Aluminium Doors Price in Kenya | Instant Quote",
+      "description": "Price aluminium doors in Kenya instantly. Choose sliding or swing designs, with fixed sides or a fixed top, and get a live quote in seconds.",
+      "h1": "Aluminium doors price in Kenya \u2014 instant quote calculator",
+      "ogImage": "/img/og/og-aluminium-doors.jpg",
+      "ogImageAlt": "Capital Builders aluminium doors price calculator",
+      "breadcrumb": [
+        { "name": "Home", "path": "/" },
+        { "name": "Aluminium Doors", "path": "/aluminium-doors.html" }
+      ],
+      "sitemap": { "priority": "0.8", "changefreq": "monthly" }
     }
   ]
 }
