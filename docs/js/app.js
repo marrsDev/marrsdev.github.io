@@ -1827,6 +1827,17 @@ if (doorHasFixedHeight) {
         console.log('Updating preview');
         
         const currentPage = getCurrentPageType();
+
+        // Steel and the china series own their preview art: selectJs sets it from
+        // img/previewLabels/<family>/ on every selection (and on the glazing
+        // toggle). Falling through to the maps below would overwrite it with the
+        // aluminium type-1 default on every recalculation.
+        if (currentPage === 'steelSlidingWindows'
+            || currentPage === 'steelSlidingDoors'
+            || currentPage === 'bathroomDoors') {
+            return;
+        }
+
         const noOfPanels = document.getElementById('noOfPanels')?.value || '2';
         const fixedPartition = document.getElementById('fixedPartition')?.value || 'noPartition';
         // REMOVE this: const topHungWindowType = document.getElementById('topHungWindowType')?.value;
